@@ -1,5 +1,26 @@
 [
   {
+    "id": "d074ad79a781aebe5a8a44b33d215d7a1f34c137",
+    "status": 1,
+    "incidentType": null,
+    "message": "04/12/2026 16:00-(Update) Bus services 52, 190, 506, 960, 966, 972, 972M and 985 are delayed by up to 60 minutes due to an accident along PIE (towards Changi) after Stevens Road.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-04T16:07:48.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "04/12/2026 16:00-(Update) Bus services 52, 190, 506, 960, 966, 972, 972M and 985 are delayed by up to 60 minutes due to an accident along PIE (towards Changi) after Stevens Road.",
+      "CreatedDate": "2026-12-04 16:07:48"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-04T08:31:00.201Z",
+    "lastSeenAt": "2026-12-04T08:31:00.201Z"
+  },
+  {
     "id": "ebb775f0d6866ffae35911af2d97f850886d1345",
     "status": 1,
     "incidentType": null,
@@ -16,7 +37,7 @@
       "Content": "03/12/2026 15:23-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint.",
       "CreatedDate": "2026-12-03 15:26:11"
     },
-    "current": true,
+    "current": false,
     "firstSeenAt": "2026-12-03T13:45:30.604Z",
     "lastSeenAt": "2026-12-03T13:45:30.604Z"
   },
