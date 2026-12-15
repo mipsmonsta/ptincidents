@@ -1,5 +1,47 @@
 [
   {
+    "id": "75f8bc0211fcd7c68e13e8a74eba5a7a1b02144b",
+    "status": 1,
+    "incidentType": null,
+    "message": "15/12/2026 20:10-Bus services 23 and 966 have been diverted due to accident on PIE (towards Tuas) at Kallang Bahru Exit. 4 bus stops skipped: BS 60069, BS 60079, BS 60089 & BS 60179.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-15T20:14:46.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "15/12/2026 20:10-Bus services 23 and 966 have been diverted due to accident on PIE (towards Tuas) at Kallang Bahru Exit. 4 bus stops skipped: BS 60069, BS 60079, BS 60089 & BS 60179.",
+      "CreatedDate": "2026-12-15 20:14:46"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-15T13:27:22.162Z",
+    "lastSeenAt": "2026-12-15T13:27:22.162Z"
+  },
+  {
+    "id": "cea345170bc71365aaf9baa93ae053ac4c1e26af",
+    "status": 1,
+    "incidentType": null,
+    "message": "15/12/2026 10:25-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-15T10:25:52.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "15/12/2026 10:25-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+      "CreatedDate": "2026-12-15 10:25:52"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-15T13:27:22.162Z",
+    "lastSeenAt": "2026-12-15T13:27:22.162Z"
+  },
+  {
     "id": "3ac71916f169ddc9c89abf6567f75d49838460a7",
     "status": 1,
     "incidentType": null,
@@ -208,26 +250,5 @@
     "current": false,
     "firstSeenAt": "2026-12-02T11:13:10.246Z",
     "lastSeenAt": "2026-12-02T11:13:10.246Z"
-  },
-  {
-    "id": "569e24086ca27fca7ca1011464c1ff2c1f2d4ca5",
-    "status": 1,
-    "incidentType": null,
-    "message": "01/12/2026 09:58-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint.",
-    "affectedLines": [],
-    "affectedStations": [],
-    "startTime": null,
-    "endTime": null,
-    "createdDate": "2026-12-01T10:01:59.000Z",
-    "lastUpdatedDate": null,
-    "affectedSegments": [],
-    "source": "TrainServiceAlerts",
-    "raw": {
-      "Content": "01/12/2026 09:58-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint.",
-      "CreatedDate": "2026-12-01 10:01:59"
-    },
-    "current": false,
-    "firstSeenAt": "2026-12-01T12:05:26.151Z",
-    "lastSeenAt": "2026-12-01T12:05:26.151Z"
   }
 ]
