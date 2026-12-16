@@ -1,5 +1,26 @@
 [
   {
+    "id": "dde5c8c8b5df790f420fc8cd79e0970eb5515656",
+    "status": 1,
+    "incidentType": null,
+    "message": "16/12/2026 10:06-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-16T10:07:11.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "16/12/2026 10:06-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+      "CreatedDate": "2026-12-16 10:07:11"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-16T06:46:05.698Z",
+    "lastSeenAt": "2026-12-16T06:46:05.698Z"
+  },
+  {
     "id": "75f8bc0211fcd7c68e13e8a74eba5a7a1b02144b",
     "status": 1,
     "incidentType": null,
@@ -16,7 +37,7 @@
       "Content": "15/12/2026 20:10-Bus services 23 and 966 have been diverted due to accident on PIE (towards Tuas) at Kallang Bahru Exit. 4 bus stops skipped: BS 60069, BS 60079, BS 60089 & BS 60179.",
       "CreatedDate": "2026-12-15 20:14:46"
     },
-    "current": true,
+    "current": false,
     "firstSeenAt": "2026-12-15T13:27:22.162Z",
     "lastSeenAt": "2026-12-15T13:27:22.162Z"
   },
@@ -37,7 +58,7 @@
       "Content": "15/12/2026 10:25-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
       "CreatedDate": "2026-12-15 10:25:52"
     },
-    "current": true,
+    "current": false,
     "firstSeenAt": "2026-12-15T13:27:22.162Z",
     "lastSeenAt": "2026-12-15T13:27:22.162Z"
   },
