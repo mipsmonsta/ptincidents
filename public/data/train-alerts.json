@@ -1,5 +1,26 @@
 [
   {
+    "id": "1a52713a561f217ed1b2401fbe590249eb8fc793",
+    "status": 1,
+    "incidentType": null,
+    "message": "22/12/2026 06:50-(Update) Bus services 39, 85, 117M, 851, 851e, 852, 853, 854, 854e, 855, 857, 858, 965 and 969 have been diverted due to a vehicle breakdown on Yishun Avenue 2 (towards Yishun Avenue 1) after Yishun Ring Road). 2 bus stops skipped: BS 59039 & BS 59049.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-22T06:58:36.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "22/12/2026 06:50-(Update) Bus services 39, 85, 117M, 851, 851e, 852, 853, 854, 854e, 855, 857, 858, 965 and 969 have been diverted due to a vehicle breakdown on Yishun Avenue 2 (towards Yishun Avenue 1) after Yishun Ring Road). 2 bus stops skipped: BS 59039 & BS 59049.",
+      "CreatedDate": "2026-12-22 06:58:36"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-21T23:46:35.861Z",
+    "lastSeenAt": "2026-12-21T23:46:35.861Z"
+  },
+  {
     "id": "1bb3c19c8e19791f54ec851934f273e6852ec124",
     "status": 1,
     "incidentType": null,
