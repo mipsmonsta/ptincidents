@@ -1,5 +1,26 @@
 [
   {
+    "id": "30ddfd2cd4383345ec6a09d09503153eafb59df5",
+    "status": 1,
+    "incidentType": null,
+    "message": "28/12/2026 09:08-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-28T09:09:48.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "28/12/2026 09:08-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+      "CreatedDate": "2026-12-28 09:09:48"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-28T01:33:41.700Z",
+    "lastSeenAt": "2026-12-28T01:33:41.700Z"
+  },
+  {
     "id": "393734bd2f6641f9e6bfe9142a75b92c5ed3c084",
     "status": 1,
     "incidentType": null,
