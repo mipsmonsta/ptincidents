@@ -18,7 +18,7 @@
     },
     "current": true,
     "firstSeenAt": "2026-12-29T03:33:54.919Z",
-    "lastSeenAt": "2026-12-29T03:33:54.919Z"
+    "lastSeenAt": "2026-12-29T12:14:35.037Z"
   },
   {
     "id": "914cbd035c9e585afc3fe3a94dcba948834a3f33",
@@ -37,7 +37,7 @@
       "Content": "29/12/2026 08:45-Bus services 44, 110, 858 and 969 are delayed by up to 25 minutes due to an accident on TPE (towards PIE) after Pasir Ris Drive 8.",
       "CreatedDate": "2026-12-29 08:54:23"
     },
-    "current": true,
+    "current": false,
     "firstSeenAt": "2026-12-29T03:33:54.919Z",
     "lastSeenAt": "2026-12-29T03:33:54.919Z"
   },
