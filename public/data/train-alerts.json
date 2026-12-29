@@ -1,5 +1,47 @@
 [
   {
+    "id": "34b318aeac9090a7a78c717baf4f48aabc9e08da",
+    "status": 1,
+    "incidentType": null,
+    "message": "29/12/2026 09:36-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-29T09:37:52.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "29/12/2026 09:36-Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+      "CreatedDate": "2026-12-29 09:37:52"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-29T03:33:54.919Z",
+    "lastSeenAt": "2026-12-29T03:33:54.919Z"
+  },
+  {
+    "id": "914cbd035c9e585afc3fe3a94dcba948834a3f33",
+    "status": 1,
+    "incidentType": null,
+    "message": "29/12/2026 08:45-Bus services 44, 110, 858 and 969 are delayed by up to 25 minutes due to an accident on TPE (towards PIE) after Pasir Ris Drive 8.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2026-12-29T08:54:23.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "29/12/2026 08:45-Bus services 44, 110, 858 and 969 are delayed by up to 25 minutes due to an accident on TPE (towards PIE) after Pasir Ris Drive 8.",
+      "CreatedDate": "2026-12-29 08:54:23"
+    },
+    "current": true,
+    "firstSeenAt": "2026-12-29T03:33:54.919Z",
+    "lastSeenAt": "2026-12-29T03:33:54.919Z"
+  },
+  {
     "id": "30ddfd2cd4383345ec6a09d09503153eafb59df5",
     "status": 1,
     "incidentType": null,
