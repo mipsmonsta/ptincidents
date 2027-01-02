@@ -1,5 +1,26 @@
 [
   {
+    "id": "56fdc37ea635ca3b64fdc73f4c485027763557f8",
+    "status": 1,
+    "incidentType": null,
+    "message": "21:09-TEL-Major delay (Update). No train service between Orchard and Gardens By the Bay stations (both bounds). Use alternative MRT lines or free bus services at affected stations. Please refer to Google Maps app for alternative routes.",
+    "affectedLines": [],
+    "affectedStations": [],
+    "startTime": null,
+    "endTime": null,
+    "createdDate": "2027-01-02T21:13:16.000Z",
+    "lastUpdatedDate": null,
+    "affectedSegments": [],
+    "source": "TrainServiceAlerts",
+    "raw": {
+      "Content": "21:09-TEL-Major delay (Update). No train service between Orchard and Gardens By the Bay stations (both bounds). Use alternative MRT lines or free bus services at affected stations. Please refer to Google Maps app for alternative routes.",
+      "CreatedDate": "2027-01-02 21:13:16"
+    },
+    "current": true,
+    "firstSeenAt": "2027-01-02T13:25:50.235Z",
+    "lastSeenAt": "2027-01-02T13:25:50.235Z"
+  },
+  {
     "id": "cfa153ee2ab981b732ce954097fbcbbd1da904d5",
     "status": 1,
     "incidentType": null,
